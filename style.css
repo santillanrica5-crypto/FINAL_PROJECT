@@ -1,0 +1,434 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+
+    /* AESTHETIC BACKGROUND */
+    background: linear-gradient(
+        135deg,
+        #7568af,
+        #7d7896
+    );
+
+    min-height:100vh;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    /* GLASS EFFECT */
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.8;
+}
+
+/* NAVIGATION */
+
+nav{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+
+    margin:15px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffd369;
+}
+
+/* MAIN SECTION */
+
+.hero{
+    width:90%;
+    margin:auto;
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+}
+
+/* GLASS CARD */
+
+.intro{
+    width: 500px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(20px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+}
+
+.intro h2{
+    font-size:35px;
+
+    margin-bottom:20px;
+}
+
+.intro p{
+    line-height:1.8;
+
+    opacity:0.9;
+}
+
+/* MAIN PHOTO */
+
+.main-photo image{
+
+    height: 100px;
+    width: 100px;
+
+    object-fit:cover;
+
+    border: radius 30px;
+
+    border:2px solid rgba(255,255,255,0.3);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+
+    transition:0.5s;
+}
+
+/* HOVER EFFECT */
+
+.main-photo img:hover{
+    transform:scale(1.05);
+
+    box-shadow:0 15px 40px rgba(255,255,255,0.2);
+}
+
+/* GALLERY */
+
+.gallery{
+    width:90%;
+    margin:auto;
+
+    margin-top:50px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+}
+
+/* PHOTO CARD */
+
+.photo-card{
+    overflow:hidden;
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    transition:0.5s;
+}
+
+.photo-card img{
+    width:100%;
+    height:320px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+/* GLASS HOVER */
+
+.photo-card:hover{
+    transform:translateY(-10px)
+    scale(1.03);
+
+    box-shadow:0 15px 40px rgba(255,255,255,0.2);
+}
+
+.photo-card:hover img{
+    transform:scale(1.1);
+}
+
+/* FOOTER */
+
+footer{
+    width:90%;
+    margin:auto;
+
+    margin-top:50px;
+    margin-bottom:20px;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+}
+/* TRAVEL PAGE DESIGN */
+
+.travel-intro{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+}
+
+/* GLASS BOX */
+
+.glass-box{
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    text-align:center;
+
+    color:white;
+}
+
+.glass-box h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.glass-box p{
+    line-height:1.8;
+    opacity:0.9;
+}
+
+/* GALLERY */
+
+.travel-gallery{
+
+    width:90%;
+
+    margin:auto;
+
+    margin-top:50px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+}
+
+/* TRAVEL CARD */
+
+.travel-card{
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    transition:0.5s;
+}
+
+/* IMAGE */
+
+.travel-card img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+/* TEXT */
+
+.travel-info{
+
+    padding:25px;
+
+    color:white;
+}
+
+.travel-info h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+}
+
+.travel-info p{
+
+    line-height:1.7;
+
+    opacity:0.9;
+}
+
+/* HOVER EFFECT */
+
+.travel-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    box-shadow:
+    0 15px 40px rgba(255,255,255,0.2);
+}
+
+.travel-card:hover img{
+
+    transform:scale(1.1);
+}
+
+/* CUTESY GALLERY */
+
+.cute-gallery{
+
+    width:90%;
+
+    margin:auto;
+
+    margin-top:50px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:35px;
+}
+
+/* PHOTO CARD */
+
+.cute-card{
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(15px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+    transition:0.5s;
+}
+
+/* IMAGE */
+
+.cute-card img{
+
+    width:100%;
+
+    height:380px;
+
+    object-fit:cover;
+
+    transition:0.5s;
+}
+
+/* HOVER EFFECT */
+
+.cute-card:hover{
+
+    transform:
+    translateY(-10px)
+    scale(1.03);
+
+    box-shadow:
+    0 15px 40px rgba(255,192,203,0.4);
+}
+
+.cute-card:hover img{
+
+    transform:scale(1.1);
+}
